@@ -89,7 +89,7 @@ env:
   MERGE_CONFIG_FILES: ""
 
   FREE_MORE_SPACE: "false"
-  PREFER_THINLTO: "true"
+  PREFER_THINLTO: "false"
 
 jobs:
   build-kernel:
